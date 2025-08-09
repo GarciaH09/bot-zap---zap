@@ -1,0 +1,18 @@
+
+📦 INSTRUÇÕES:
+
+1. Instale o pkg (caso ainda não tenha):
+   npm install -g pkg
+
+2. Instale as dependências (uma vez):
+   npm install
+
+3. Para rodar com Node.js:
+   node bot.js
+
+4. Para gerar o executável .exe:
+   pkg .
+
+⚠️ IMPORTANTE:
+Ao executar o .exe pela primeira vez, ele mostrará o QR Code para conectar com o WhatsApp.
+Depois disso, ele salva a sessão na pasta .wwebjs_auth e não precisará escanear de novo.
